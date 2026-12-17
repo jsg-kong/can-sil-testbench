@@ -1,0 +1,8 @@
+﻿Line,Timestamp(s),CAN_ID,Raw_Hex,Defect_Detail
+85,0.900000,0x386,A045A0C5A045A005,"FAIL (Checksum Error: 수신=1, 계산=12)"
+87,0.920000,0x386,C085C0C5C005C085,"FAIL (Counter Error: 이전=12 -> 기대=13, 실제=14)"
+204,2.200000,0x386,40B840F840384038,FAIL (Out of Range: WHL_SPD_FL=450.00 km/h > 300.0 km/h)
+206,2.220000,0x386,F6C9F6C9F609F609,"FAIL (Counter Error: 이전=13 -> 기대=14, 실제=15)"
+286,3.100000,0x386,F889F889F809F809,"FAIL (Counter Error: 이전=10 -> 기대=11, 실제=10)"
+378,4.175000,0x386,900690C690069086,FAIL (Timeout: 지연=95.0ms > 한계=60ms)
+380,4.195000,0x386,6D466DC66D066D46,"FAIL (Counter Error: 이전=11 -> 기대=12, 실제=13)"
